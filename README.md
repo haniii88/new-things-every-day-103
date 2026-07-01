@@ -1,5 +1,5 @@
 # new-things-every-day-103
-/* New Things Every Day — Day 103 */
+/* New Things Every Day — Da 103 */
 /* Generates a daily execution report with a checksum */
 
 function dailyLog103() {
